@@ -12,4 +12,4 @@ Welcome to the BookLed wiki! Here you will find detailed instructions on how to 
 - [Jupyter notebook codes](Jupyter-notebook-codes)
 - [FAQs](FAQs)
 
-To dowload the jupyter notebook codes go to (Jupyter-notebook-codes)
+To dowload the jupyter notebook codes go to [Jupyter notebook codes](Jupyter-notebook-codes)
