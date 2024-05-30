@@ -10,4 +10,3 @@ Welcome to the BookLed wiki. Here you will find detailed instructions on how to 
 - [BookLed Console Commands](BookLed-Console-Commands)
 - [BookLed Re-Calibration](BookLed-Re-Calibration)
 - [FAQs](FAQs)
-- [Hardware Specifications](Hardware-Specifications)
