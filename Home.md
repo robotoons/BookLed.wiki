@@ -1,6 +1,6 @@
 # BookLed wiki!
 
-Welcome to the BookLed wiki. Here you will find detailed instructions on how to set up, use, and troubleshoot your BookLed device.
+Welcome to the BookLed wiki! Here you will find detailed instructions on how to set up, use, and troubleshoot your BookLed device.
 
 - [Description](Description)
 - [Silabs Drivers Installation](Silabs-Drivers-Installation)
