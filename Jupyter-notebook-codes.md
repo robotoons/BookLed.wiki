@@ -1,3 +1,14 @@
 ### Experiment 1
 ## Hello Owl! (hello World!)
 
+This jupyter notebook represents the "Hello World" code for the BookLed.
+With this code, by connecting the BookLed via USB, you can read the page sensor.
+- [Hello Owl](Hello-Owl)
+
+
+### Experiment 2
+## Talking Book! (english version)
+
+With this jupyter notebook you will make the book speak with the animated cartoon voices in English.
+- [Talking Book English](Talking-Book-English)
+
