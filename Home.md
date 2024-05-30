@@ -11,3 +11,5 @@ Welcome to the BookLed wiki! Here you will find detailed instructions on how to 
 - [BookLed Re-Calibration](BookLed-Re-Calibration)
 - [Jupyter notebook codes](Jupyter-notebook-codes)
 - [FAQs](FAQs)
+
+To dowload the jupyter notebook codes go to (Jupyter-notebook-codes)
