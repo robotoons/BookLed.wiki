@@ -47,10 +47,7 @@ This wiki page provides step-by-step instructions for setting up and running the
      source myenv/bin/activate
      ```
 5. Install the required dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-   If `requirements.txt` is not provided, manually install the necessary packages:
+   Manually install the necessary packages:
    ```bash
    pip install pyserial jupyter
    ```
