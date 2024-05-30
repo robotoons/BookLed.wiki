@@ -119,4 +119,4 @@ The provided Python code reads data from a serial port, extracts page numbers fr
   ```
   The main loop continuously calls `read_last_page_number` and prints the current page number. It handles keyboard interrupts to gracefully stop the program and ensures the serial port is closed upon termination.
 
-By following these instructions, you should be able to set up the environment, install necessary dependencies, run the Jupyter notebook, and understand the functionality of the provided code.
+By following these instructions, you should be able to set up the environment, install necessary dependencies, run the Jupyter notebook, and understand the functionality of the "Hello Owl!" code.
