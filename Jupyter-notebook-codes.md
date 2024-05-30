@@ -1,7 +1,7 @@
 Here you can dowload all the jupyter codes to play with BookLed, **python** and **Generative AI**.
 
 ### Experiment 1
-## Hello Owl! (hello World!)
+## Hello Owl! (Hello World!)
 
 This jupyter notebook represents the "Hello World" code for the BookLed.
 With this code, by connecting the BookLed via USB, you can read the page sensor.
