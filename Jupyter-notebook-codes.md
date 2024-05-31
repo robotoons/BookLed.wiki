@@ -14,3 +14,9 @@ With this code, by connecting the BookLed via USB, you can read the page sensor.
 With this jupyter notebook you will make the book speak with the animated cartoon voices in English.
 - [Talking Book English](Talking-Book-English)
 
+
+### Experiment 3
+## Generative AI Book! (italian version)
+
+With this jupyter notebook you will make the book speak with AI generated storytelling.
+- [Generative AI Book Italian](Generative-AI-Book-Italian)
