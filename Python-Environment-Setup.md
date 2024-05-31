@@ -13,7 +13,7 @@ Open Command Prompt and execute the following commands to create and activate a 
 
 ```sh
 python -m venv bookled-env
-bookled-env\Scriptsctivate
+.\Scripts\Activate
 ```
 
 ### 2. Upgrade pip
@@ -23,8 +23,8 @@ Ensure that you have the latest version of `pip`:
 pip install --upgrade pip
 ```
 
-### 3. Install ffmpeg
-You need to install `ffmpeg`, which is required by `pydub` for audio file conversion. Follow these steps:
+### 3. Install ffmpeg (experiments with MP3 audio)
+For experiments with MP3 audio, You need to install `ffmpeg`, which is required by `pydub` for audio file conversion. Follow these steps:
 
 #### 3.1 Install ffmpeg-downloader
 Install `ffmpeg-downloader` using pip:
@@ -77,16 +77,20 @@ Create a `.env` file in the root directory of your project and add your OpenAI A
 ```
 OPENAI_API_KEY=your_openai_api_key
 ```
+### 7. Download jupyter notebooks
+1. Open the GitHub repository link. For example: [GitHub Link](https://github.com/robotoons/BookLed/blob/main/codes/jupyter%20notebooks/BookLed%20Experiment%201%20(Hello%20Owl!).ipynb)
+2. Click on the `Raw` button to view the raw file.
+3. Right-click on the page and select `Save as...` to download the file to your local machine in the `bookled-env` folder .
 
-### 7. Run the Code
+### 8. Run the Notebook
 Now you should be able to run the provided code within your `bookled-env` virtual environment. Ensure the virtual environment is activated:
 
 ```sh
 bookled-env\Scripts\activate
-python your_script.py
+jupyter notebook
 ```
 
-Replace `your_script.py` with the name of your Python script file.
+inside jupter execute the desired notebook.
 
 ## Summary of Commands
 Here is a summary of all commands in sequence:
