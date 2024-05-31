@@ -9,6 +9,7 @@ Welcome to the BookLed wiki! Here you will find detailed instructions on how to 
 - [The BookLed Page Sensor](The-BookLed-Page-Sensor)
 - [BookLed Console Commands](BookLed-Console-Commands)
 - [BookLed Re-Calibration](BookLed-Re-Calibration)
+- [Python Environment Setup](Python-Environment-Setup)
 - [Jupyter notebook codes](Jupyter-notebook-codes)
 - [FAQs](FAQs)
 
