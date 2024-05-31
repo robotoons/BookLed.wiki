@@ -117,4 +117,4 @@ ffdl install --add-path
 pip install <path_to_downloaded_whl_file>
 ```
 
-By following these steps, you should be able to set up your environment and run the BookLed experiment codes without issues.
+By following these steps, you should be able to set up your environment and run the BookLed experiments.
