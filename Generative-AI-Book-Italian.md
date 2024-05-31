@@ -1,7 +1,7 @@
 # BookLed Experiment 3 (AI Book!)
 
 ## Overview
-This script is designed for an experimental setup called "BookLed," where pages of a physical book are read, and AI-generated audio content in Italian is supplied automatically as the pages turn. Here’s a detailed explanation of how the script works:
+This script is designed for an experimental setup of "BookLed," where pages of a physical card board book are read, and AI-generated audio content in Italian is supplied automatically as the pages turn. Here’s a detailed explanation of how the script works:
 
 ## Initial Setup and Configuration
 1. **Imports and Dependencies:**
