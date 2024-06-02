@@ -63,7 +63,7 @@ This wiki page provides step-by-step instructions for setting up and running the
 
 ## 4) Explanation of How the Code Works
 
-The provided Python code reads data from a serial port, extracts page numbers from the data, and continuously displays the latest page number.
+The provided Python code reads data from the serial port of the BookLed, extracts page numbers from the data, and continuously displays the latest page number.
 
 ### Code Breakdown
 
@@ -104,7 +104,7 @@ The provided Python code reads data from a serial port, extracts page numbers fr
           if last_page is not None:
               return last_page
   ```
-  This function reads data from the serial port, cleans it, splits it by the delimiter `P:`, and extracts the last valid page number in hexadecimal format. It converts the hex value to decimal and returns it.
+  This function reads data from the serial port of the BookLed, cleans it, splits it by the delimiter `P:`, and extracts the last valid page number in hexadecimal format. It converts the hex value to decimal and returns it.
 
 - **Main Loop**:
   ```python
