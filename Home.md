@@ -5,6 +5,7 @@ Welcome to the BookLed wiki! Here you will find detailed instructions on how to 
 - [Description](1.-Description)
 - [Silabs Drivers Installation](2.-Silabs-Drivers-Installation)
 - [TeraTerm Installation](3.-TeraTerm-Installation)
+- [Create an OpenAI Account](4.-Create-an-OpenAI-Account)
 - [Connecting the BookLed to the PC](4.-Connecting-the-BookLed-to-the-PC)
 - [The BookLed Page Sensor](5.-The-BookLed-Page-Sensor)
 - [BookLed Console Commands](6.-BookLed-Console-Commands)
