@@ -14,3 +14,5 @@ Welcome to the BookLed wiki! Here you will find detailed instructions on how to 
 - [FAQs](FAQs)
 
 To dowload the jupyter notebook codes go to [Jupyter notebook codes](9.-Jupyter-notebook-codes)
+
+To dowload the BookLed Technical Manual go to [BookLed Technical Manual](https://github.com/robotoons/BookLed/blob/main/docs/BookLed%20technical%20manual%20v1.0.pdf)
