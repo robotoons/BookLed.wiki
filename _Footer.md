@@ -1,2 +1,3 @@
-<img src="docs/images/robotoons_869x315.png" alt="Robotoons logo Image" width="400">
-<img src="docs/images/xontontox.jpg" alt="Xontontox is calling home Image" width="300">
+<div style="text-align: center;">
+  <img src="https://github.com/robotoons/BookLed/blob/main/docs/images/robotoons_869x315.png" alt="Robotoons logo" width="200">
+</div>
