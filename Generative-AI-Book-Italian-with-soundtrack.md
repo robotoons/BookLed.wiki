@@ -84,5 +84,5 @@ This wiki page provides step-by-step instructions for setting up and running the
 4. Ensure you have an active OpenAI API account.
 5. Power on the BookLed device.
 
-For complete Puthon and ffmpeg setup for windows 10, go to the wiki page [Python Environment Setup](8.-Python-Environment-Setup).
+For complete Python and ffmpeg setup for windows 10, go to the wiki page [Python Environment Setup](8.-Python-Environment-Setup).
 
