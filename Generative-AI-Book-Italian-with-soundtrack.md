@@ -1,4 +1,4 @@
-# BookLed Experiment 6 (AI Book with Voiceover and Soundtrack) - ITALIAN
+# BookLed Experiment 4 (AI Book with Voiceover and Soundtrack) - ITALIAN
 
 ## Overview
 
