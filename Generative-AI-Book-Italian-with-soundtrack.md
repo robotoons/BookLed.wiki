@@ -6,6 +6,9 @@ This Python script is designed for an experiment where turning the pages of the 
 
 This wiki page provides step-by-step instructions for setting up and running the "AI Book Italian with soundtrack" jupyter notebook code from this GitHub repository.
 
+<div style="display: flex; align-items: center;">
+  <img src="https://github.com/robotoons/BookLed/blob/main/docs/images/BookLed_Diagram_Soundtrack.jpg" alt="BookLed Diagram" width="800" style="margin-right: 10px;">
+</div>
 
 ## Prerequisites
 
