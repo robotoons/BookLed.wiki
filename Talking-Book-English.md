@@ -8,7 +8,7 @@
 1. Open a Command Prompt or PowerShell window.
 2. Navigate to the directory where you want to create your environment.
 3. Run the following command to create a new virtual environment (replace `myenv` with your desired environment name):
-   `python -m venv myenv`
+   `python -m venv bookled-env`
 Activate the virtual environment:
    For Command Prompt:
    `myenv\Scripts\activate`
@@ -19,21 +19,10 @@ For PowerShell:
 
 #### 3) Copying the Jupyter Notebook from GitHub to the Environment
 **Manual Method:**
-[Talking Book English](https://github.com/robotoons/BookLed/blob/main/codes/jupyter%20notebooks/BookLed%20Experiment%202%20(Talking%20Book!)%20-%20ENGLISH.ipynb).
+Copy notebook from GitHub: [Talking Book English](https://github.com/robotoons/BookLed/blob/main/codes/jupyter%20notebooks/BookLed%20Experiment%202%20(Talking%20Book!)%20-%20ENGLISH.ipynb).
 Click on the "Raw" button to view the raw notebook file.
 Save the file to your local machine with a .ipynb extension.
-**Using Git:**
-Open a Command Prompt or PowerShell window.
-Navigate to your desired directory. 
-Run the following command to clone the repository:
-```bash
-git clone https://github.com/robotoons/BookLed.git
-```
 
-Navigate to the directory containing the notebook:
-```bash
-cd BookLed/codes/jupyter notebooks/
-```
 
 #### 4) Installing All Dependencies in the Environment with Pip
 Ensure your virtual environment is activated.  
@@ -44,8 +33,8 @@ pip install pyserial pydub pyaudio requests jupyter
 ```
 
 #### 5) Activating the Environment and Running the Jupyter Notebook
-Ensure your virtual environment `myenv` is activated.  
-Navigate to the directory `myenv` containing the Jupyter notebook.  
+Ensure your virtual environment `bookled-env` is activated.  
+Navigate to the directory `bookled-env` containing the Jupyter notebook.  
 Start the Jupyter notebook server:
 ```bash
 jupyter notebook
