@@ -16,4 +16,4 @@ Paper and cardboard are "living" materials. Therefore, sometimes, humidity, exce
 
 ## WHERE CAN I BUY A BOOKLED?
 
-You can buy a BookLed from [Tindie!](https://www.tindie.com/products/robotoons/bookled/))
+You can buy a BookLed from [Tindie](https://www.tindie.com/products/robotoons/bookled/)!
