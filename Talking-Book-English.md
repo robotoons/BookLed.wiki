@@ -7,7 +7,7 @@
 #### 2) Creating a Python Environment
 1. Open a Command Prompt or PowerShell window.
 2. Navigate to the directory where you want to create your environment.
-3. Run the following command to create a new virtual environment (replace `myenv` with your desired environment name):
+3. Run the following command to create a new virtual environment (replace `bookled-env` with your desired environment name):
    `python -m venv bookled-env`
 Activate the virtual environment:
    For Command Prompt:
