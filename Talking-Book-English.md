@@ -19,7 +19,7 @@ For PowerShell:
 
 #### 3) Copying the Jupyter Notebook from GitHub to the Environment
 **Manual Method:**
-Go to the GitHub repository link.
+[Talking Book English](https://github.com/robotoons/BookLed/blob/main/codes/jupyter%20notebooks/BookLed%20Experiment%202%20(Talking%20Book!)%20-%20ENGLISH.ipynb).
 Click on the "Raw" button to view the raw notebook file.
 Save the file to your local machine with a .ipynb extension.
 **Using Git:**
