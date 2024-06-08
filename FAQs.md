@@ -14,3 +14,6 @@ Luckily you don't have to replace or buy any new batteries. To recharge, simply 
 
 Paper and cardboard are "living" materials. Therefore, sometimes, humidity, excessive heat, and other environmental factors can cause small deformations of the cardboard and the electronic sensor (which is not alive) struggles and reads a wrong page. But don't worry: the sensor can be recalibrated as many times as you want (see Re-Calibration chapter of this manual at page 24). However, remember not to keep the BookLed too hot or humid otherwise the sensor could still lose calibration!
 
+## WHERE CAN I BUY A BOOKLED?
+
+([You can buy it from Tindie!](https://www.tindie.com/products/robotoons/bookled/))
