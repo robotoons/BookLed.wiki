@@ -1,5 +1,10 @@
 # FAQs
 
+## IT IS REALLY A PAPER BOOK?
+
+Yes. BookLed is a real, high-quality paper book.
+All electronic components are hidden inside the cover or pages, preserving the look and feel of a traditional printed book.
+
 ## HOW IT WORKS
 
 To fully enjoy the BookLed, place it on a table and press the button at the top. To turn it on, you have to press it in the central part (be careful because the button can have three directions). As you turn the pages, the light animations and sounds will change depending on the page you are reading. If the brightness seems too strong you can adjust it by pressing the button to the left several times. If you want to read the book without the sound effects being played, just press the button to the right. To turn off the BookLed just press the button towards the center a second time. When the lights tend towards reddish it means that the BookLed is running out of battery.
